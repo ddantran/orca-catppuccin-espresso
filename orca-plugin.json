@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "catppuccin-espresso",
+  "name": "Catppuccin Espresso",
+  "version": "0.1.0",
+  "description": "True-black OLED app and terminal theme with crisp white text and Catppuccin Mocha pastels for code and terminal colors.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "catppuccin-espresso",
+        "title": "Catppuccin Espresso",
+        "path": "themes/espresso.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "catppuccin-espresso-terminal",
+        "title": "Catppuccin Espresso",
+        "path": "terminal/espresso.json"
+      }
+    ]
+  }
+}
