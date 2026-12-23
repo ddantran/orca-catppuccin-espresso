@@ -3,7 +3,25 @@
   "id": "catppuccin-espresso",
   "name": "Catppuccin Espresso",
   "version": "0.1.0",
-  "description": "True-black OLED app and terminal theme with crisp white text and Catppuccin Mocha pastels for code and terminal colors.",
+  "description": "Unofficial true-black OLED take on Catppuccin: an app and terminal theme with crisp white text and Catppuccin Mocha pastels for code and terminal colors.",
+  "author": {
+    "name": "DDan",
+    "url": "https://github.com/ddantran"
+  },
+  "repository": "https://github.com/ddantran/orca-catppuccin-espresso",
+  "license": "MIT",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A true-black workspace with pastel TypeScript code and a terminal, next to the title Catppuccin Espresso"
+  },
+  "screenshots": [
+    {
+      "path": "images/workspace.png",
+      "alt": "Illustrated preview of the theme: a TypeScript file, a terminal with the 16 terminal colors, and a file list with git colors, all on true black",
+      "caption": "Illustrated preview of the app and terminal themes",
+      "theme": "dark"
+    }
+  ],
   "engines": {
     "orca": ">=1.4.246"
   },
