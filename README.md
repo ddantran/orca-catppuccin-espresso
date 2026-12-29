@@ -1,5 +1,7 @@
 # Catppuccin Espresso
 
+[![Orca installs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fonorca.dev%2Fplugins%2Fstats.json&query=%24.plugins%5B%27ddantran.catppuccin-espresso%27%5D.installs&label=Orca%20installs)](https://onorca.dev/plugins/ddantran/orca-catppuccin-espresso)
+
 ![Catppuccin Espresso: a true-black workspace with pastel code and a terminal](images/cover.png)
 
 An unofficial Catppuccin variant for Orca: an app theme and terminal theme with true-black OLED
